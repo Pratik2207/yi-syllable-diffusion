@@ -63,8 +63,7 @@ python yi_gif.py     --run runs/full
 python compare_grid.py --run runs/full --out assets/real_vs_generated.png
 ```
 
-> 💡 Paths work both locally (`D:\YI scipt Diffusion`) and on Colab — the notebook
-> auto-detects the environment.
+
 
 ---
 
