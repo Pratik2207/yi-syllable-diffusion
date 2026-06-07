@@ -1,0 +1,19 @@
+# Yi Syllable Diffusion — pinned, verified dependencies
+# Local install (GPU): install a CUDA build of torch FIRST, e.g.
+#   pip install torch==2.6.0 torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cu124
+# On Google Colab, torch/torchvision are preinstalled — skip those two lines.
+
+torch==2.6.0
+torchvision==0.21.0
+diffusers==0.31.0
+accelerate==1.1.1
+datasets==3.1.0
+huggingface_hub==0.26.2
+safetensors==0.7.0
+pytorch-fid==0.3.0
+pillow==12.2.0
+numpy==2.4.6
+scipy==1.17.1
+matplotlib==3.10.9
+imageio==2.37.3
+tqdm==4.68.1

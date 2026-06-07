@@ -1,0 +1,31 @@
+# venv
+YI Diff/
+*.venv/
+__pycache__/
+*.pyc
+
+# generated data & runs (regenerate with the scripts/notebook)
+data/
+runs/
+animation_frames/
+yi-syllable-diffusion/
+generated/
+
+# keep curated docs assets (committed): assets/*.png, assets/*.gif
+# but ignore stray large outputs at repo root
+/diffusion_process.gif
+/diffusion_process_grid.png
+/diffusion_steps.gif
+/real_vs_generated.png
+/diffusion_steps_visualization.png
+
+# reference notebook (third-party, large) and background-task logs
+Copy_of_*.ipynb
+*.output
+
+# OS
+.DS_Store
+Thumbs.db
+
+# harness internal
+.claude/

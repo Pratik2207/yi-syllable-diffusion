@@ -1,0 +1,26 @@
+[
+  {
+    "size": 116,
+    "fidelity": 14.156,
+    "coverage": 14.687,
+    "diversity": 15.802
+  },
+  {
+    "size": 291,
+    "fidelity": 13.423,
+    "coverage": 13.938,
+    "diversity": 15.718
+  },
+  {
+    "size": 582,
+    "fidelity": 13.395,
+    "coverage": 13.71,
+    "diversity": 16.808
+  },
+  {
+    "size": 1165,
+    "fidelity": 13.008,
+    "coverage": 13.205,
+    "diversity": 16.866
+  }
+]
